@@ -1,4 +1,6 @@
+-- create db 2
 CREATE OR REPLACE DATABASE STOREDPROC_DB;
+-- creating a schema 1
 CREATE SCHEMA SF_SCHEMA;
 
 --create a test table call INVENTORY in this schema. We will be using sample data provided by Snowflake to populate this table.
